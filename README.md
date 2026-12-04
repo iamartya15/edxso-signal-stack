@@ -1,5 +1,6 @@
 # Signal Stack - Company Intelligence & Executive Briefing Engine
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 **EDXSO AI Engineer Intern - Assignment 1 submission by Amartya Kushwaha**
 
 Signal Stack turns public information about a company into a weekly
@@ -111,3 +112,10 @@ tests/                  pytest suite (7 tests, all offline)
 data/                   SQLite DB (runtime) + exported datasets
 docs/TECHNICAL.md       technical documentation
 ```
+
+## Author
+
+**Amartya Kushwaha** — final-year B.Tech CSE (AI & ML), R.R. Institute of Modern Technology, Lucknow.
+
+- GitHub: [@iamartya15](https://github.com/iamartya15)
+- LinkedIn: [Amartya Kushwaha](https://www.linkedin.com/in/amartya-kushwaha-70204832b)
